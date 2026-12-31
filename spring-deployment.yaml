@@ -33,7 +33,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ayoubdakhli/backend:1.0
+          image: ayoubdakhli/backend:2.16
           ports:
             - containerPort: 8080
           envFrom:

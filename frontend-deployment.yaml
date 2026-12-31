@@ -35,7 +35,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ayoubdakhli/frontend:1.1
+          image: ayoubdakhli/frontend:2.16
           ports:
             - containerPort: 80
           volumeMounts:
